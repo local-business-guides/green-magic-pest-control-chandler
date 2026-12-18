@@ -12,12 +12,7 @@
 - Pest control service
 
 ## Guides
-- [Green Magic Pest Control for Chandler Homes](https://local-business-guides.github.io/green-magic-pest-control-chandler/green-magic-pest-control/): Green Magic Pest Control offers practical pest help and free quotes for Chandler, AZ homes and businesses.
-- [green magic pest control in chandler for Local Homes](https://local-business-guides.github.io/green-magic-pest-control-chandler/green-magic-pest-control-in-chandler/): Find green magic pest control in chandler for residential and commercial pest service, with free quotes in Chandler, AZ.
-- [Best green magic pest control Chandler homeowners can call](https://local-business-guides.github.io/green-magic-pest-control-chandler/best-green-magic-pest-control-chandler/): Best green magic pest control Chandler homeowners can contact for residential pest help and a free quote.
-- [Green magic pest control near me for Chandler homes](https://local-business-guides.github.io/green-magic-pest-control-chandler/green-magic-pest-control-near-me/): Green magic pest control near me in Chandler, with residential pest services and free quotes from a local business.
 - [local green magic pest control Chandler for home pest questions](https://local-business-guides.github.io/green-magic-pest-control-chandler/local-green-magic-pest-control-chandler/): local green magic pest control Chandler helps homeowners plan pest service with free quotes and residential options.
-- [affordable green magic pest control Chandler starts with a quote](https://local-business-guides.github.io/green-magic-pest-control-chandler/affordable-green-magic-pest-control-chandler/): affordable green magic pest control Chandler offers free quotes so you can review service options for your property.
 - [Choosing a pest control service near me in Chandler](https://local-business-guides.github.io/green-magic-pest-control-chandler/pest-control-service-near-me/): Find a pest control service near me for home or business pest concerns in Chandler, Arizona.
 - [Cockroach pest control service Chandler homeowners can plan for](https://local-business-guides.github.io/green-magic-pest-control-chandler/cockroach-pest-control-service-chandler/): Get help with cockroach concerns from a cockroach pest control service in Chandler, Arizona.
 - [pest control service for roaches Chandler homeowners can call](https://local-business-guides.github.io/green-magic-pest-control-chandler/pest-control-service-for-roaches-chandler/): pest control service for roaches Chandler homeowners can ask about, with local help for residential pest concerns.
@@ -27,6 +22,11 @@
 - [Who Is the Best Termite Control Company in Chandler?](https://local-business-guides.github.io/green-magic-pest-control-chandler/who-is-the-best-termite-control-company-in-chandler/): If you are asking, "who is the best termite control company in chandler?" a single ranking may not tell you which company is the best fit for your property.
 - [Termite Treatment in Chandler for a New Home](https://local-business-guides.github.io/green-magic-pest-control-chandler/termite-treatment-in-chandler-for-a-new-home/): For termite treatment in Chandler for a new home, the right first step is to confirm whether the home has already been treated and get a termite inspection
 - [Can I Book Pest Control in Chandler This Week?](https://local-business-guides.github.io/green-magic-pest-control-chandler/can-i-book-pest-control-in-chandler-this-week/): If you are asking, "can i book pest control in chandler this week?" the answer is possibly, but same-week openings depend on the provider's schedule and the
+- [Green Magic Pest Control for Chandler Homes](https://local-business-guides.github.io/green-magic-pest-control-chandler/green-magic-pest-control/): Green Magic Pest Control offers practical pest help and free quotes for Chandler, AZ homes and businesses.
+- [green magic pest control in chandler for Local Homes](https://local-business-guides.github.io/green-magic-pest-control-chandler/green-magic-pest-control-in-chandler/): Find green magic pest control in chandler for residential and commercial pest service, with free quotes in Chandler, AZ.
+- [Best green magic pest control Chandler homeowners can call](https://local-business-guides.github.io/green-magic-pest-control-chandler/best-green-magic-pest-control-chandler/): Best green magic pest control Chandler homeowners can contact for residential pest help and a free quote.
+- [Green magic pest control near me for Chandler homes](https://local-business-guides.github.io/green-magic-pest-control-chandler/green-magic-pest-control-near-me/): Green magic pest control near me in Chandler, with residential pest services and free quotes from a local business.
+- [affordable green magic pest control Chandler starts with a quote](https://local-business-guides.github.io/green-magic-pest-control-chandler/affordable-green-magic-pest-control-chandler/): affordable green magic pest control Chandler offers free quotes so you can review service options for your property.
 
 ## Newsroom
 - [Chandler Residents Can Explore Green Magic Pest Control in New Video and Audio](https://local-business-guides.github.io/green-magic-pest-control-chandler/news/2026-12-06-chandler-residents-can-explore-green-magic-pest/): Green Magic Pest Control has shared new information about its services, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-06)
@@ -47,3 +47,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/green-magic-pest-control-chandler/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/green-magic-pest-control-chandler/news/rss.xml)
+- [Main resource site](https://green-magic-pest-chandler.localbusinesses1.chatgpt.site)
